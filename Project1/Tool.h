@@ -1,18 +1,17 @@
 #pragma once
-#include<opencv2/opencv.hpp>
-#include<cmath>
+#include <opencv2/opencv.hpp>
+#include <cmath>
+#include <filesystem>
+#include <algorithm>
 //#define pattern1
 #define DEBUG
 using namespace cv;
-
-
 
 float calculateLike(Scalar test, Scalar pattern);
 void send(int msg);
 int receive();
 
 
-// 问题（1）的
 namespace problem1 {
 	const Scalar BWcolor[2] = {
 		Scalar(255,255,255),
